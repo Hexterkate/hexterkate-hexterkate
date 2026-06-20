@@ -1,9 +1,6 @@
-# Hi, I'm Hex 👋
-
 Electrical Engineering Student focused on Cloud Computing, Infrastructure Automation, Linux, and IoT Systems.
 
 ## Currently Learning
-
 - AWS Solutions Architect Associate
 - Terraform
 - Linux Administration
@@ -11,7 +8,6 @@ Electrical Engineering Student focused on Cloud Computing, Infrastructure Automa
 - Docker
 
 ## Areas of Interest
-
 - Cloud Engineering
 - DevOps
 - Infrastructure as Code
@@ -20,26 +16,19 @@ Electrical Engineering Student focused on Cloud Computing, Infrastructure Automa
 - Cyber-Physical Systems
 
 ## Current Goal
-
-Become a Cloud Engineer while building expertise in IoT, Edge Computing, and Cyber-Physical Systems.
+Building scalable cloud infrastructures and developing expertise in IoT, Edge Computing, and Cyber-Physical Systems.
 
 ## Technologies
-
-- AWS
-- Terraform
-- Linux
-- Git
-- Python
-- Networking
+- **Cloud:** AWS
+- **IaC & Automation:** Terraform, Git
+- **OS & Scripting:** Linux, Python
+- **Core Concepts:** Networking
 
 ## Projects
-
-🚧 AWS Labs (In Progress)
-
-🚧 Terraform Infrastructure Labs (In Progress)
-
-🚧 IoT Monitoring Platform (Planned)
+- 🚧 [AWS Labs](https://github.com/hexterkate/aws-solutions-architect-labs) (In Progress)
+- 🚧 [Terraform Infrastructure Labs](https://github.com/hexterkate/terraform-infrastructure-labs) (In Progress)
+- 📅 IoT Monitoring Platform (Planned)
 
 ## Connect With Me
-
 LinkedIn: https://www.linkedin.com/in/hexterkate/
+
